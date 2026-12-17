@@ -27,9 +27,9 @@ public:
   void set_destroy_callback(std::function<void(DmaBuffer *)> cb);
   bool set_data(void * data, std::size_t size);
 
-  int fd() const {return fd_;}
-  int size() const {return size_;}
-  void * addr() const {return addr_;}
+  int fd() const { return fd_; }
+  int size() const { return size_; }
+  void * addr() const { return addr_; }
 
 private:
   int fd_{0};
